@@ -1,0 +1,10 @@
+9 11
+RRRRRRRRRRR
+RS....R...R
+R.RRR.R.R.R
+R.R...R.R.R
+R.RRR.RR..R
+R........RR
+RRR.R.R..RR
+R...R..R.MR
+RRRRRRRRRRR
